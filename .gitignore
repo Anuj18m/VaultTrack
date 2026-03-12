@@ -1,0 +1,9 @@
+# compiled binaries
+*.exe
+
+# runtime data
+data/accounts.dat
+
+# OS files
+.DS_Store
+Thumbs.db
